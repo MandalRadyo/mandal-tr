@@ -117,14 +117,27 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      margin-bottom: 1.15rem;
+      margin-bottom: 1.25rem;
     }
 
-    .brand-wordmark {
-      width: min(440px, 86vw);
-      height: auto;
+    .brand-crop {
+      position: relative;
+      width: min(460px, 88vw);
+      aspect-ratio: 8.81 / 1;
+      overflow: hidden;
       display: block;
-      filter: drop-shadow(0 6px 24px rgba(239, 226, 200, 0.08));
+    }
+
+    .brand-crop img {
+      position: absolute;
+      width: 123.46%;
+      max-width: none;
+      height: auto;
+      left: -11.73%;
+      top: -503%;
+      display: block;
+      user-select: none;
+      pointer-events: none;
     }
 
     .sr-only {
@@ -292,24 +305,9 @@
       <span class="badge">mandal.tr</span>
       <h1>
         <span class="sr-only">MANDAL</span>
-        <svg class="brand-wordmark" viewBox="0 0 684 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <!-- M -->
-          <path d="M16 73V25C16 17 23 16 29 21L65 50L101 21C107 16 114 17 114 25V73" stroke="#efe2c8" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="38" cy="67" r="5.5" fill="#efe2c8"/>
-          <circle cx="92" cy="67" r="5.5" fill="#efe2c8"/>
-          <!-- A -->
-          <path d="M138 73L163 22C166 17 170 16 176 16H190C196 16 200 17 203 22L228 73" stroke="#efe2c8" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="183" cy="54" r="5.5" fill="#efe2c8"/>
-          <!-- N -->
-          <path d="M252 73V24C252 16 260 15 266 21L328 69C334 75 342 74 342 66V17" stroke="#efe2c8" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- D -->
-          <path d="M368 17V73H424C446 73 458 61 458 45C458 29 446 17 424 17H368Z" stroke="#efe2c8" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- A -->
-          <path d="M482 73L507 22C510 17 514 16 520 16H534C540 16 544 17 547 22L572 73" stroke="#efe2c8" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="527" cy="54" r="5.5" fill="#efe2c8"/>
-          <!-- L -->
-          <path d="M596 17V63C596 70 600 73 607 73H668" stroke="#efe2c8" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+        <span class="brand-crop" aria-hidden="true">
+          <img src="/mandal4.png" alt="" />
+        </span>
       </h1>
       <p class="subtitle">
         Kültür, edebiyat, antik tarih ve bağımsız müzik yayıncılığını tek çatı altında buluşturan dijital ekosistem.
